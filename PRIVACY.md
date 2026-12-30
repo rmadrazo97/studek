@@ -16,6 +16,8 @@ With "Online", the text or topic goes to our server, and from there to Anthropic
 
 A photo or a PDF is turned into text on your device, and only that text is sent. If you give a web address, the app loads the page straight from that site, which sees your network address as it does in a browser.
 
+If you report cards that the AI made, those cards are sent to us by email through our server, so that we can look at them, with the version of the app and whether they were made on your device or online. The app asks before it sends them, and your name isn't sent. The server doesn't keep them, and we use the email only to look into the report. So that nobody floods us, the server counts reports under a code that changes every day and is deleted the next night.
+
 To send nothing more, choose "This iPhone", or don't make cards with AI.
 
 To know how many sets of cards you have left, the app sends what the App Store signed: that this copy of Studek is genuine, and whether you have Studek Plus. The server checks the signature and doesn't keep it. It keeps only scrambled codes made from Apple's numbers for your copy of the app and your subscription, how many sets were used and tried, and when a month of Plus ends. The code for a month of Plus is deleted within about two days after that month. The one for your free sets stays, so that they are given only once. There is no name and no email address with it, and we can't tell from it who you are.
@@ -54,4 +56,4 @@ Write to [acloudbrew@proton.me](mailto:acloudbrew@proton.me). This app is made b
 
 ---
 
-ACLOUDBREW STUDIOS LLC. Last changed 28 December 2026
+ACLOUDBREW STUDIOS LLC. Last changed 30 December 2026
